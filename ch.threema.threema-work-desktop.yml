@@ -40,7 +40,7 @@ modules:
         # Path to the cached Electron headers. See `generated-pnpm-sources.json` and look for the
         # `dest` directory of the
         # https://www.electronjs.org/headers/v{VERSION}/node-v{VERSION}-headers.tar.gz source.
-        npm_config_nodedir: /run/build/threema-desktop/flatpak-node/cache/node-gyp/45.2.3
+        npm_config_nodedir: /run/build/threema-desktop/flatpak-node/cache/node-gyp/45.3.3
         pnpm_config_offline: 'true'
         # The release age is being verified when the lockfile is updated.
         pnpm_config_minimum_release_age: '0'
@@ -84,8 +84,8 @@ modules:
       # Project source code.
       - type: git
         url: https://github.com/threema-ch/threema-desktop.git
-        commit: '92650641a09d57e11b7e6a7842add315b6f53b3d'
-        tag: v2.0-beta68
+        commit: 'd139e7a5c911998d7fd10ca395a80eb3e0ae4c3b'
+        tag: v2.0-beta69
       # Node dependencies, updated with `flatpak_node_generator`.
       - generated-pnpm-sources.json
       # Rust dependencies for the launcher and libthreema, updated with `flatpak-cargo-generator`.

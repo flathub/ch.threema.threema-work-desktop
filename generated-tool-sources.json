@@ -1,8 +1,8 @@
 [
   {
     "type": "archive",
-    "url": "https://static.rust-lang.org/dist/2026-03-26/rust-1.94.1-aarch64-unknown-linux-gnu.tar.xz",
-    "sha256": "bb1267e956ef7887049236d26b37e987da383e190c7d95c80731a302af01b650",
+    "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-aarch64-unknown-linux-gnu.tar.xz",
+    "sha256": "a48fb1e853be56ce9b8e2751f5464dbd5e16440cd81e237920f3a5e7e806333e",
     "dest": "rust-dist",
     "only-arches": [
       "aarch64"
@@ -19,8 +19,8 @@
   },
   {
     "type": "archive",
-    "url": "https://static.rust-lang.org/dist/2026-03-26/rust-1.94.1-x86_64-unknown-linux-gnu.tar.xz",
-    "sha256": "294b3d81fa72e62581276290c60c81eb8b58498d333d422ca1dfc432877d0c40",
+    "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+    "sha256": "231fcae47ee950621374725b5fc3b5441d2fbda2955ac45dd7dc816d8876cfe7",
     "dest": "rust-dist",
     "only-arches": [
       "x86_64"
@@ -37,8 +37,8 @@
   },
   {
     "type": "archive",
-    "url": "https://static.rust-lang.org/dist/2026-03-26/rust-std-1.94.1-wasm32-unknown-unknown.tar.xz",
-    "sha256": "26b8953083b942aeaf870de742962e4ba17c0da2095725fbf4ab5ab85a4d5fd5",
+    "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-wasm32-unknown-unknown.tar.xz",
+    "sha256": "5f628f857dd00a8aa3fcac2e275665d2782066a5795274ed124c5b560f46423c",
     "dest": "rust-std-wasm32"
   },
   {
@@ -50,8 +50,8 @@
   },
   {
     "type": "archive",
-    "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.114/wasm-bindgen-0.2.114-aarch64-unknown-linux-musl.tar.gz",
-    "sha256": "39103878ad3c0016f2d04b7b4a6206c974240286852abac5736d017a43703958",
+    "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.129/wasm-bindgen-0.2.129-aarch64-unknown-linux-musl.tar.gz",
+    "sha256": "2ed4351c35dd9440308bbb02767d47ea278efe851a52465300f3c94f5b6c2a87",
     "dest": "wasm-bindgen",
     "only-arches": [
       "aarch64"
@@ -59,8 +59,8 @@
   },
   {
     "type": "archive",
-    "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.114/wasm-bindgen-0.2.114-x86_64-unknown-linux-musl.tar.gz",
-    "sha256": "ce21be002bdbc22ede2a5cf250cb801d2106956fc3c529c75d9452729db3490c",
+    "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.129/wasm-bindgen-0.2.129-x86_64-unknown-linux-musl.tar.gz",
+    "sha256": "82d12bb940e2d4e72e0d5605387fc1b8ca179044e012b620f0ce4e7440e8320e",
     "dest": "wasm-bindgen",
     "only-arches": [
       "x86_64"
@@ -68,8 +68,8 @@
   },
   {
     "type": "archive",
-    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_124/binaryen-version_124-aarch64-linux.tar.gz",
-    "sha256": "6291bd9a57d8e046f3bc099a4db386c147433a87f71c783a901c5b1792e38de3",
+    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-aarch64-linux.tar.gz",
+    "sha256": "89c07ea56faf38d0fbecf36ca8ec0721756716185f265b568e133d427f299bf8",
     "dest": "wasm-binaryen",
     "only-arches": [
       "aarch64"
@@ -77,8 +77,8 @@
   },
   {
     "type": "archive",
-    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_124/binaryen-version_124-x86_64-linux.tar.gz",
-    "sha256": "0290c3779fedf592b8da0ded3032ff55c41a2b7bfa2d6bf7b7bac6f0e6e28963",
+    "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux.tar.gz",
+    "sha256": "2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489",
     "dest": "wasm-binaryen",
     "only-arches": [
       "x86_64"
@@ -106,16 +106,54 @@
   },
   {
     "type": "archive",
-    "url": "https://registry.npmjs.org/pnpm/-/pnpm-11.26.0.tgz",
-    "sha512": "fc0e2bf890b9f983611f1ab68c0637bce914390653699f83c1a78b005ed25f2c81e77920c8fd8eee2ecf0b58b28cdcb00a84d97f69bcf7c56b2f344710238664",
+    "url": "https://registry.npmjs.org/pnpm/-/pnpm-12.27.0.tgz",
+    "sha512": "49a274cf0cd4b3674b4f03c089f686cd7437083d35f4393146f9262c1b3bb7cede18743b849b4d28c48b693952597e8f59da02115c53142b691e38e852088d05",
     "dest": "pnpm"
   },
   {
     "type": "shell",
     "commands": [
-      "chmod +x pnpm.mjs",
-      "ln -s pnpm.mjs pnpm"
+      "chmod +x bin/pnpm.mjs",
+      "ln -s pnpm.mjs bin/pnpm"
     ],
-    "dest": "pnpm/bin"
+    "dest": "pnpm"
+  },
+  {
+    "type": "archive",
+    "url": "https://registry.npmjs.org/@pnpm/exe.linux-arm64/-/exe.linux-arm64-12.27.0.tgz",
+    "sha512": "881422b4bf321cc807499ab486fd132e771e325f9893a5a96ef3dfb8f15a45b2196f5346e9aec7c7e357498b5e6b537b7e22cfef321878653508648d4e329e24",
+    "dest": "pnpm/node_modules/@pnpm/exe.linux-arm64",
+    "only-arches": [
+      "aarch64"
+    ]
+  },
+  {
+    "type": "shell",
+    "commands": [
+      "chmod +x pnpm"
+    ],
+    "dest": "pnpm/node_modules/@pnpm/exe.linux-arm64",
+    "only-arches": [
+      "aarch64"
+    ]
+  },
+  {
+    "type": "archive",
+    "url": "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.27.0.tgz",
+    "sha512": "b27c0d1a77f6bf23be75ccb4d701e3ede3dc18e5dabe6ed0086021a7371f5b514b9261cdedad8cdcb0f69d0b504ab99b5e66e807df899140e3a87935c5110077",
+    "dest": "pnpm/node_modules/@pnpm/exe.linux-x64",
+    "only-arches": [
+      "x86_64"
+    ]
+  },
+  {
+    "type": "shell",
+    "commands": [
+      "chmod +x pnpm"
+    ],
+    "dest": "pnpm/node_modules/@pnpm/exe.linux-x64",
+    "only-arches": [
+      "x86_64"
+    ]
   }
 ]
